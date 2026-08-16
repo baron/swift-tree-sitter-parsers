@@ -1,0 +1,12 @@
+# Third-party code is intentionally vendored so consumers build without network access.
+# Preserve its exact inventoried bytes and do not rewrite upstream whitespace.
+Sources/CTreeSitter/** -text whitespace=-blank-at-eol,-blank-at-eof linguist-vendored=true
+Sources/CTreeSitterSwift/** -text whitespace=-blank-at-eol,-blank-at-eof linguist-vendored=true
+Sources/CTreeSitterJavaScriptTypeScript/** -text whitespace=-blank-at-eol,-blank-at-eof linguist-vendored=true
+Sources/CTreeSitterPython/** -text whitespace=-blank-at-eol,-blank-at-eof linguist-vendored=true
+Sources/CTreeSitterRust/** -text whitespace=-blank-at-eol,-blank-at-eof linguist-vendored=true
+Sources/CTreeSitterGo/** -text whitespace=-blank-at-eol,-blank-at-eof linguist-vendored=true
+
+# Grammar parsers and scanners are generated upstream.
+Sources/**/parser.c linguist-generated=true
+Sources/**/scanner.c linguist-generated=true

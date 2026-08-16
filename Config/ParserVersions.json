@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 3,
+  "packageVersion": "1",
+  "vendorInventory": "Config/ParserVendorInventory.sha256",
+  "core": {
+    "id": "tree-sitter",
+    "version": "0.26.12",
+    "repository": "https://github.com/tree-sitter/tree-sitter",
+    "tag": "v0.26.12",
+    "commit": "808e4b1fc06e269a107c4bd8bd936cc6fde18b00",
+    "sourceArchiveURL": "https://codeload.github.com/tree-sitter/tree-sitter/tar.gz/808e4b1fc06e269a107c4bd8bd936cc6fde18b00",
+    "sourceArchiveSHA256": "c518bb11e52cdf9841e9aa84b51fa6b6335aacd833861f02060d5ebf389b853d",
+    "license": "MIT",
+    "licenseFile": "Packaging/Licenses/tree-sitter-core-MIT.txt",
+    "target": "CTreeSitter"
+  },
+  "grammars": [
+    {
+      "id": "swift",
+      "languageIDs": [
+        "swift"
+      ],
+      "version": "0.7.3-generated",
+      "license": "MIT",
+      "licenseFiles": [
+        "Packaging/Licenses/tree-sitter-swift-MIT.txt"
+      ],
+      "target": "CTreeSitterSwift",
+      "sources": [
+        {
+          "repository": "https://github.com/alex-pinkus/tree-sitter-swift",
+          "tag": "0.7.3-with-generated-files",
+          "commit": "31d17fe7e818a2048c808b5c6fdc2dc792f4f5b5",
+          "sourceArchiveURL": "https://codeload.github.com/alex-pinkus/tree-sitter-swift/tar.gz/31d17fe7e818a2048c808b5c6fdc2dc792f4f5b5",
+          "sourceArchiveSHA256": "6be61819aca68710dce8a83dae147474d6c2cba37c48a84daa9f442de96f0be8"
+        }
+      ]
+    },
+    {
+      "id": "javascript-typescript",
+      "languageIDs": [
+        "javascript",
+        "typescript"
+      ],
+      "version": "javascript-0.25.0+typescript-0.23.2",
+      "license": "MIT",
+      "licenseFiles": [
+        "Packaging/Licenses/tree-sitter-javascript-MIT.txt",
+        "Packaging/Licenses/tree-sitter-typescript-MIT.txt"
+      ],
+      "target": "CTreeSitterJavaScriptTypeScript",
+      "sources": [
+        {
+          "repository": "https://github.com/tree-sitter/tree-sitter-javascript",
+          "tag": "v0.25.0",
+          "commit": "44c892e0be055ac465d5eeddae6d3e194424e7de",
+          "sourceArchiveURL": "https://codeload.github.com/tree-sitter/tree-sitter-javascript/tar.gz/44c892e0be055ac465d5eeddae6d3e194424e7de",
+          "sourceArchiveSHA256": "a13fa28148e41bb939b2c2b8cd73c4b4295273b70cbac55a7a589020f52b9611"
+        },
+        {
+          "repository": "https://github.com/tree-sitter/tree-sitter-typescript",
+          "tag": "v0.23.2",
+          "commit": "f975a621f4e7f532fe322e13c4f79495e0a7b2e7",
+          "sourceArchiveURL": "https://codeload.github.com/tree-sitter/tree-sitter-typescript/tar.gz/f975a621f4e7f532fe322e13c4f79495e0a7b2e7",
+          "sourceArchiveSHA256": "4de2e82e557810eecb93cb3b31fbb3bd28ba4c91ba9a6c6164bcaa074125b7b5"
+        }
+      ]
+    },
+    {
+      "id": "python",
+      "languageIDs": [
+        "python"
+      ],
+      "version": "0.25.0",
+      "license": "MIT",
+      "licenseFiles": [
+        "Packaging/Licenses/tree-sitter-python-MIT.txt"
+      ],
+      "target": "CTreeSitterPython",
+      "sources": [
+        {
+          "repository": "https://github.com/tree-sitter/tree-sitter-python",
+          "tag": "v0.25.0",
+          "commit": "293fdc02038ee2bf0e2e206711b69c90ac0d413f",
+          "sourceArchiveURL": "https://codeload.github.com/tree-sitter/tree-sitter-python/tar.gz/293fdc02038ee2bf0e2e206711b69c90ac0d413f",
+          "sourceArchiveSHA256": "b74d8ba6730535354175436208fe1452fd464f235263959ca40b8bf32cb23dc6"
+        }
+      ]
+    },
+    {
+      "id": "rust",
+      "languageIDs": [
+        "rust"
+      ],
+      "version": "0.24.2",
+      "license": "MIT",
+      "licenseFiles": [
+        "Packaging/Licenses/tree-sitter-rust-MIT.txt"
+      ],
+      "target": "CTreeSitterRust",
+      "sources": [
+        {
+          "repository": "https://github.com/tree-sitter/tree-sitter-rust",
+          "tag": "v0.24.2",
+          "commit": "77a3747266f4d621d0757825e6b11edcbf991ca5",
+          "sourceArchiveURL": "https://codeload.github.com/tree-sitter/tree-sitter-rust/tar.gz/77a3747266f4d621d0757825e6b11edcbf991ca5",
+          "sourceArchiveSHA256": "dee82ddfd01bfc3a8ed201cc03b56448107d3217a4b3a7a8fc7fa6bc32b2405b"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "languageIDs": [
+        "go"
+      ],
+      "version": "0.25.0",
+      "license": "MIT",
+      "licenseFiles": [
+        "Packaging/Licenses/tree-sitter-go-MIT.txt"
+      ],
+      "target": "CTreeSitterGo",
+      "sources": [
+        {
+          "repository": "https://github.com/tree-sitter/tree-sitter-go",
+          "tag": "v0.25.0",
+          "commit": "1547678a9da59885853f5f5cc8a99cc203fa2e2c",
+          "sourceArchiveURL": "https://codeload.github.com/tree-sitter/tree-sitter-go/tar.gz/1547678a9da59885853f5f5cc8a99cc203fa2e2c",
+          "sourceArchiveSHA256": "a71543d63f82b917457f47a3f6dbecd8087592fabc49a757da82c3e00c0e93de"
+        }
+      ]
+    }
+  ]
+}
